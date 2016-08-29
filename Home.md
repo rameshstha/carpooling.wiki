@@ -1,11 +1,11 @@
 Welcome to the carpooling Web Application
 
-### Instructor: Professor-  Asad Saad 
+### Instructor: Professor -  [Asaad Saad](https://www.mum.edu/academic-departments/computer-science/faculty-profiles/asaad-saad/)
 
  **Project Team Member:**
 * [Ramesh Shrestha](https://github.com/rameshstha) 
 * [Dharma Kshetri ](dharmakshetri.com.np/)
-* Govinda Dangal
+* [Govinda Dangal](https://github.com/gkdangal)
 
 ***
 
